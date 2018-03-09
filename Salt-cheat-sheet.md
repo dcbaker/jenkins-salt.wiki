@@ -10,3 +10,5 @@ salt-key -L
 salt-key -d otc-gfxtest-sklgt2-06.jf.intel.com
 # update system to salt spec
 salt '\*machine-name\*' state.highstate
+# update the machine fully
+sudo salt '\*byt-07\*' pkg.upgrade 'dist_upgrade=True'

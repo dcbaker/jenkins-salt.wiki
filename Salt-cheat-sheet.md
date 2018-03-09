@@ -8,3 +8,5 @@ salt-run fileserver.update
 salt-key -L 
 # delete key
 salt-key -d otc-gfxtest-sklgt2-06.jf.intel.com
+# update system to salt spec
+salt '\*' state.highstate

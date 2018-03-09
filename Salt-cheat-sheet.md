@@ -4,3 +4,7 @@ salt '\*gfxtest\*' pkg.refresh_db
 salt '\*gfxtest-bxt-01\*' pkg.install libvulkan1
 # refresh package list from git
 salt-run fileserver.update
+# list keys
+salt-key -L 
+# delete key
+salt-key -d otc-gfxtest-sklgt2-06.jf.intel.com
